@@ -1,0 +1,57 @@
+*.py[cod]
+assets/external/
+.web
+__pycache__/
+*.db
+.states
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Python
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Testing y cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Bases de datos locales
+*.sqlite
+*.sqlite3
+
+# Caché y temporales
+.cache/
+tmp/
+temp/
+
+# Git
+.git/
+
+# Reflex
+.web/
+.rx/
